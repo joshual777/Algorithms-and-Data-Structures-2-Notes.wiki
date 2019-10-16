@@ -30,6 +30,8 @@ CDFS (CD Room)
 
 FAT 32 (Windows/OS)
 
+![i_21 4](https://user-images.githubusercontent.com/18080793/66886401-6cbc7880-ef94-11e9-810f-0668e6c1fd41.gif)
+
 
 **Programmers use an API to interact with the file system**
 
@@ -50,6 +52,8 @@ Easy to use
 
 Random Access
 
+
+![i_21 1](https://user-images.githubusercontent.com/18080793/66886398-6c23e200-ef94-11e9-99d8-3531f4280aaf.gif)
 
 
 **Disk Permanent Storage**
@@ -130,6 +134,8 @@ Essential for many applications, for example databases
 
 ## File Metadata 
 
+![i_21 3](https://user-images.githubusercontent.com/18080793/66886400-6cbc7880-ef94-11e9-8369-e925adef91ab.gif)
+
 **Directories** 
 
 Files used to keep track of files
@@ -138,7 +144,9 @@ Simplest form of directory system in having files
 
 A hierarchical directory system allowed to have as many directories as we needed grasped in a suitable way 
 
-File System Implementations
+
+
+**File System Implementations**
 
 File systems are stored on disks
 
@@ -146,6 +154,7 @@ Sector 0 of the disk is called **MASTER BOOT RECORD (MBR) and is used to boot th
 
 At the end of the MBR is the partition table
 
+![i_21 2](https://user-images.githubusercontent.com/18080793/66886399-6cbc7880-ef94-11e9-929c-af182b464933.gif)
 
 **Boot Block:** Small program that leads the operating system in the partition
 **Superblock:** Key parameters
@@ -177,5 +186,9 @@ Contiguous allocation: All blocks of a file are physically next one of each othe
 **The main advantage of this scheme is that the i-node need to be in memory only when the corresponding file is opened. Less overhead.** 
 
 
+![i_21 5](https://user-images.githubusercontent.com/18080793/66886402-6cbc7880-ef94-11e9-8516-d8931e6f32f4.gif)
+![i_21 6](https://user-images.githubusercontent.com/18080793/66886405-6d550f00-ef94-11e9-948b-173115ea28ed.gif)
+![i_21 7](https://user-images.githubusercontent.com/18080793/66886406-6d550f00-ef94-11e9-9b75-ec6c0b1334cd.gif)
+![i_21 8](https://user-images.githubusercontent.com/18080793/66886407-6deda580-ef94-11e9-87a3-4d9091eff5e9.gif)
 
 
