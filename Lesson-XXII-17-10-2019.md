@@ -38,7 +38,7 @@ Most commonly used to compress multimedia data (audio, video, images) specially 
 Allows the original data to be perfectly reconstructed from the compression data
 
 
-# Huffman code (David Huffman)
+**Huffman code (David Huffman)**
 
 
 Most prevalently used of compression algorithms
