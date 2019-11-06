@@ -1,1 +1,1 @@
-Summary: 
+Summary: This lesson took 1 hour, due to the professor had a personal emergency. Last lesson the class was divided in three groups in order to present a different compression algorithm, in my group the LZW Algorithm was assigned. Besides explain the algorithm and how it works, we must to organized an activity to review different concepts explained before, we diced to make a letter soup. 
