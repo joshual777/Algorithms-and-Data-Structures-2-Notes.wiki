@@ -1,1 +1,1 @@
-Summary: 
+Summary: This lesson the professor gave us brief introduction to SQL which is a well-known software to manage databases, besides we took Quiz 8 which was abut RAIDS and Quiz 9 which was about File System, the next lesson we are going to study the main four functions in a database.
