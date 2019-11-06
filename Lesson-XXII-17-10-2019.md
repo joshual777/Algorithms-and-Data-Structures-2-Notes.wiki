@@ -1,4 +1,5 @@
-Summary: The lesson started with an introduction to compress algorithms giving by the professor, he explained the two types of them, and their requirements, he gave curious examples of the too. Then when we finished the Huffman algorithm, he assigns us to solve an algorithm by a giving sentence.
+Summary: The lesson started with an introduction to compress algorithms giving by the professor, he explained the two types of them, and their requirements, he gave curious examples of the too. Then when we finished the Huffman algorithm, he assigns us to solve an algorithm by a giving sentence, that exercise must be checked with the tutor in order to check if it was solved in the correct way. The class was divided in three groups, each of them will present a different Compress 
+Algorithm in the next lesson.
 
 ### Compression Algorithms 
 
