@@ -1,4 +1,4 @@
-Summary: THE LAST LESSON! This lesson we studied another functions in SQL (images below), was a brief introduction because we have a course just to study databases. At the end we did the portofolio activity 2 which consisted in associate a serie of words related to Algorithms Devolpment Techniques in order to make a word map to explain each of them. 
+Summary: THE LAST LESSON! This lesson we studied another functions in SQL (images below), was a brief introduction because we have a course just to study databases. At the end we did the portofolio activity 2 which consisted in associate a serie of words related to Algorithms Design Techniques in order to make a word map to explain each of them. 
 
 Here are the scrips worked in SQL related to the main four functiones **DELETE, INSERT, UPDATE** and **SELECT **
 
