@@ -6,7 +6,7 @@ LZ77 also known as the spine of the modern compression algorithms
 
 **How it works?**
 
-****Anticipation Buffer:** Distance form the beginning to the star of the repetitive sequence **
+****Anticipation Buffer:** Distance form the beginning to the star of the repetitive sequence**
 
 **Search Buffer:** The element to search and compare
 
@@ -35,33 +35,33 @@ https://www.youtube.com/watch?v=2PZz-8O3L6A
 
 ## LZW 
 
--Lossless compression algorithm developed by Terry Welch in 1984 as an improved version of the LZ78 algorithm
+- Lossless compression algorithm developed by Terry Welch in 1984 as an improved version of the LZ78 algorithm
 
--The key is to breed on the fly, and automatically in a single pass
+- The key is to breed on the fly, and automatically in a single pass
 
 a dictionary of strings that are within the text to be compressed
 
--This allows the file to be rendered when it is compressed
+- This allows the file to be rendered when it is compressed
 of this dictionary
 
--Each individual character of the text to be encoded is assigned an equivalence
+- Each individual character of the text to be encoded is assigned an equivalence
 from 0-255 with this the input table is formed
 
--This allows you to represent each element in a simpler way
+- This allows you to represent each element in a simpler way
 
--On the fly he identifies repeated sequences in the data
+- On the fly he identifies repeated sequences in the data
 and add them to the code table
 
--Finally, the recodification of obtain taking each code of the file and
+- Finally, the recodification of obtain taking each code of the file and
 translating it from the compressed file with respect to the table
 
--It came to be used moderately, but in all its breadth in the compress program
+- It came to be used moderately, but in all its breadth in the compress program
 
 - It was widely used since it became part of the GIF graphic format in 1987
 
--It became the first widely used general purpose data compression method.
+- It became the first widely used general purpose data compression method.
 
--In long texts, compress approximately half of the original size.
+- In long texts, compress approximately half of the original size.
 
 ### IN ORDER TO EXPLAIN IN A BETTER WAY THIS ALGORTIHM I MADE THE FOLLOWING VIDEO (IS IN SPANISH)
 https://www.youtube.com/watch?v=gptJ6p59W-U
