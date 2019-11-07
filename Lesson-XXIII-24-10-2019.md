@@ -27,7 +27,7 @@ The string is split in little pieces in order that one piece is the same to the 
 
 Is the same plus one symbol
 
-**In other to read more about this algorithm the following sites can help you: **
+**In other to read more about this algorithm the following sites can help you:**
 
 http://webdiis.unizar.es/~elvira/LZ.pdf
 
